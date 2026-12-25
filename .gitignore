@@ -1,0 +1,29 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Raw competition datasets (never push to Hugging Face Space)
+data/raw/
+
+# Node / frontend dependencies
+node_modules/
+app/frontend/node_modules/
+
+# Local runtime databases & logs
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+
+# Environment & IDE files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
