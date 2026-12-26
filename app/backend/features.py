@@ -63,17 +63,21 @@ SPEED_TO_DAYS = {
 }
 
 STATE_CODE_TO_NAME = {
-    41326: "Selangor",
+    41336: "Johor",
+    41325: "Kedah",
+    41367: "Kelantan",
     41401: "Kuala Lumpur",
-    41327: "Pulau Pinang",
-    41325: "Johor",
+    41415: "Labuan",
     41324: "Melaka",
-    41330: "Perak",
     41332: "Negeri Sembilan",
-    41336: "Kedah",
     41335: "Pahang",
-    41342: "Sarawak",
+    41330: "Perak",
+    41380: "Perlis",
+    41327: "Pulau Pinang",
     41345: "Sabah",
+    41342: "Sarawak",
+    41326: "Selangor",
+    41361: "Terengganu",
 }
 
 HEALTH_KEYWORDS = ("vaccin", "neuter", "spay", "deworm", "vet", "steril", "health", "check", "recover", "injur")

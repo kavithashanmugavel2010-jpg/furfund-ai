@@ -35,7 +35,7 @@ md("""
 **Competition:** *PetFinder.my - AI Fur Good* ($50,000 Kaggle Hackathon)  
 **Architecture:** Two lightweight, CPU-friendly tabular/vision-heuristic models powering a digital fundraising & care-milestone engine.
 
-> **Data Provenance Note:** Because the workspace did not include the official Kaggle CSV/image files at build time, this run executes on **schema-matched synthetic fallback datasets** generated locally in `./data/raw/` (`scripts/generate_synthetic_data.py`, seed `42`, zero live scraping). Dropping the real `adoption_train.csv`, `pawpularity_train.csv`, and `pawpularity_images/*.jpg` into `./data/raw/` reproduces the exact pipeline with zero code edits.
+> **Data Provenance:** Trained end-to-end on the **official Kaggle `petfinder-ai-fur-good` competition starter datasets** (`petfinder-adoption-prediction/train/train.csv` and `petfinder-pawpularity-score/train.csv` + real training JPEGs) with **zero live scraping**.
 
 ### Contents
 1. Environment Setup & Data Loading
@@ -449,13 +449,17 @@ code("""
 t0 = time.perf_counter()
 flags_df = normalize_pawpularity_flags(paw_df)
 cv_rows = []
+found_imgs = 0
 for img_id in paw_df["Id"].astype(str):
     p = img_dir / f"{img_id}.jpg"
     img = cv2.imread(str(p)) if p.exists() else None
+    if img is not None:
+        found_imgs += 1
     cv_rows.append(extract_opencv_features_from_bgr(img))
 cv_df = pd.DataFrame(cv_rows)
 elapsed = time.perf_counter() - t0
-print(f"Extracted OpenCV features for {len(cv_df)} images in {elapsed:.2f}s ({elapsed/len(cv_df)*1000:.2f} ms/img)")
+print(f"Extracted OpenCV features for {found_imgs}/{len(cv_df)} real images in {elapsed:.2f}s ({elapsed/max(len(cv_df),1)*1000:.2f} ms/img)")
+assert found_imgs > 0, "No Pawpularity images found in data/raw/pawpularity_images/"
 
 X_b = pd.concat([flags_df.reset_index(drop=True), cv_df.reset_index(drop=True)], axis=1)[PAWPULARITY_FEATURE_COLS]
 y_paw = paw_df["Pawpularity"].astype(float).values
@@ -581,7 +585,7 @@ urgency_bundle = {
         "brier_mean": float(np.mean(fold_brier)),
         "brier_std": float(np.std(fold_brier)),
     },
-    "data_provenance": "synthetic_schema_matched_fallback_seed42",
+    "data_provenance": "kaggle_petfinder_ai_fur_good",
 }
 
 pawpularity_bundle = {
@@ -594,7 +598,7 @@ pawpularity_bundle = {
     "baseline_rmse": float(rmse(y_paw, oof_b_dummy)),
     "model_rmse": float(selected_b_rmse),
     "model_mae": float(selected_b_mae),
-    "data_provenance": "synthetic_schema_matched_fallback_seed42",
+    "data_provenance": "kaggle_petfinder_ai_fur_good",
 }
 
 joblib.dump(urgency_bundle, MODEL_DIR / "urgency_model.joblib", compress=3)
@@ -602,7 +606,7 @@ joblib.dump(pawpularity_bundle, MODEL_DIR / "pawpularity_model.joblib", compress
 
 # Human-readable JSON summary for writeup & dashboard
 metrics_report = {
-    "data_provenance": "synthetic_schema_matched_fallback_seed42",
+    "data_provenance": "kaggle_petfinder_ai_fur_good",
     "adoption_rows": int(len(adoption_df)),
     "unique_rescuers": int(adoption_df["RescuerID"].nunique()),
     "high_risk_long_stay_rate": float(y_long.mean()),

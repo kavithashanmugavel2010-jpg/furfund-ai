@@ -1,462 +1,318 @@
 [
   {
-    "RescuerID": "SH0000_SPC",
-    "name": "SPCA Selangor",
-    "tier": "Verified Shelter",
-    "state": "Selangor",
-    "monthly_cap_myr": 6000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0001_PAW",
-    "name": "PAWS Animal Welfare",
-    "tier": "Verified Shelter",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0002_HOP",
-    "name": "Hope Rescue KL",
-    "tier": "Verified Shelter",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 6000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0003_PEN",
-    "name": "Penang Fur Haven",
-    "tier": "Verified Shelter",
-    "state": "Johor",
-    "monthly_cap_myr": 12000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0004_JOH",
-    "name": "Johor Stray Care",
-    "tier": "Verified Shelter",
-    "state": "Melaka",
-    "monthly_cap_myr": 12000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0005_MYP",
-    "name": "MyPetsHaven Rescue",
-    "tier": "Verified Shelter",
-    "state": "Perak",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0006_S.I",
-    "name": "S.I. Home Shelter",
-    "tier": "Verified Shelter",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0007_MEL",
-    "name": "Melaka Paws Sanctuary",
-    "tier": "Verified Shelter",
-    "state": "Kedah",
-    "monthly_cap_myr": 8000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0008_IPO",
-    "name": "Ipoh Second Chance",
-    "tier": "Verified Shelter",
-    "state": "Pahang",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0009_KLA",
-    "name": "Klang Valley Tails",
-    "tier": "Verified Shelter",
-    "state": "Sarawak",
-    "monthly_cap_myr": 12000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0010_SER",
-    "name": "Seremban Whiskers",
-    "tier": "Verified Shelter",
-    "state": "Sabah",
-    "monthly_cap_myr": 8000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0011_ALO",
-    "name": "Alor Setar Paws",
-    "tier": "Verified Shelter",
-    "state": "Selangor",
-    "monthly_cap_myr": 6000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0012_KUA",
-    "name": "Kuantan Stray Friends",
-    "tier": "Verified Rescue Group",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0013_KUC",
-    "name": "Kuching Kindred Paws",
-    "tier": "Verified Rescue Group",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0014_KK ",
-    "name": "KK Animal Aid",
-    "tier": "Verified Rescue Group",
-    "state": "Johor",
-    "monthly_cap_myr": 12000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0015_SUB",
-    "name": "Subang Fur Collective",
-    "tier": "Verified Rescue Group",
-    "state": "Melaka",
-    "monthly_cap_myr": 8000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0016_BAN",
-    "name": "Bangsar Cat Sanctuary",
-    "tier": "Verified Rescue Group",
-    "state": "Perak",
-    "monthly_cap_myr": 12000,
-    "verified": true
-  },
-  {
-    "RescuerID": "SH0017_CYB",
-    "name": "Cyberjaya Rescue Hub",
-    "tier": "Verified Rescue Group",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 15000,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00000",
+    "RescuerID": "950faa2f1f8f9a959edc946ea8fe3224",
     "name": "Community Rescuer #001",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00001",
+    "RescuerID": "1a70ae319d6cd9d4517106868a38eb0c",
     "name": "Community Rescuer #002",
     "tier": "Individual Rescuer",
-    "state": "Sarawak",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00002",
+    "RescuerID": "975aff52892853616474c89c8fa8d039",
     "name": "Community Rescuer #003",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00003",
+    "RescuerID": "73d96f41bd0c35130751aaffaa51c45c",
     "name": "Community Rescuer #004",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1200,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00004",
+    "RescuerID": "7522a956159af6466d785ac75e4f9f56",
     "name": "Community Rescuer #005",
     "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00005",
+    "RescuerID": "ec698968540cf58a5234979f01e1d346",
     "name": "Community Rescuer #006",
     "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00006",
-    "name": "Community Rescuer #007",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00007",
-    "name": "Community Rescuer #008",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "ee2747ce26468ec44c7194e7d1d9dad9",
+    "name": "Partner Shelter #07 (Kuala Lumpur)",
+    "tier": "Verified Shelter",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 12000,
     "verified": true
   },
   {
-    "RescuerID": "IR00008",
+    "RescuerID": "4d2400be2e2e78265f5c84345b7a3415",
+    "name": "Rescue Group #08 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "8927d0c262749c3ed92b5ccec4198f62",
     "name": "Community Rescuer #009",
     "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00009",
+    "RescuerID": "e0cb4fde90c8d2c7ffe0624ce30d8f44",
     "name": "Community Rescuer #010",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00010",
+    "RescuerID": "135e2318498af3d14b6a5edd30e5af70",
     "name": "Community Rescuer #011",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00011",
+    "RescuerID": "71c49912b7d6640076cab6f509cc4523",
     "name": "Community Rescuer #012",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00012",
+    "RescuerID": "9cf09abb0f942be59c4b134c4d245583",
     "name": "Community Rescuer #013",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00013",
+    "RescuerID": "b1575bdb2258bf3243e9c55860321027",
     "name": "Community Rescuer #014",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00014",
+    "RescuerID": "5535c568331e90e6d62db3fb286c61d3",
     "name": "Community Rescuer #015",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00015",
-    "name": "Community Rescuer #016",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00016",
-    "name": "Community Rescuer #017",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00017",
-    "name": "Community Rescuer #018",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00018",
-    "name": "Community Rescuer #019",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00019",
-    "name": "Community Rescuer #020",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00020",
-    "name": "Community Rescuer #021",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00021",
-    "name": "Community Rescuer #022",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
+    "RescuerID": "3937a695ba7235b85e725d270455f0c8",
+    "name": "Rescue Group #16 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00022",
-    "name": "Community Rescuer #023",
+    "RescuerID": "cc451ff8d30e8f5b2657933c6601c8b2",
+    "name": "Community Rescuer #017",
     "tier": "Individual Rescuer",
     "state": "Melaka",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b53c34474d9e24574bcec6a3d3306a0d",
+    "name": "Partner Shelter #18 (Selangor)",
+    "tier": "Verified Shelter",
+    "state": "Selangor",
+    "monthly_cap_myr": 12000,
     "verified": true
   },
   {
-    "RescuerID": "IR00023",
+    "RescuerID": "e7c6a2e756afd643d46f8be711274502",
+    "name": "Community Rescuer #019",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "3e09e92398dd12739e74ccc747c69106",
+    "name": "Community Rescuer #020",
+    "tier": "Individual Rescuer",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "6757d0b9d5b72d8b78c20e355c7fe62c",
+    "name": "Community Rescuer #021",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "66077dc8dce8372073d31cb60cb95c43",
+    "name": "Community Rescuer #022",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "4c6601f08f45991f7aece4ba86e54ed8",
+    "name": "Community Rescuer #023",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "e42308eb4cb45fb2d5361013f4370013",
     "name": "Community Rescuer #024",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00024",
+    "RescuerID": "23a604934e75adf0f54c32de4fc4bba2",
     "name": "Community Rescuer #025",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00025",
+    "RescuerID": "474291aa0a14c28c46ce30010f814c27",
     "name": "Community Rescuer #026",
     "tier": "Individual Rescuer",
-    "state": "Perak",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00026",
+    "RescuerID": "d34293d67e9f17e44de7f2dbb55ecd46",
     "name": "Community Rescuer #027",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Sarawak",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00027",
+    "RescuerID": "42d8ff353fbe3e1db8ae40b84974d576",
     "name": "Community Rescuer #028",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00028",
+    "RescuerID": "9ef456db9869e54bcbf4d20e71a93d25",
     "name": "Community Rescuer #029",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00029",
+    "RescuerID": "f99869b1db2ea8d66775581f8f061aa0",
     "name": "Community Rescuer #030",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Negeri Sembilan",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "8ffce5c58bc69ccac0ceee68ddce6ffd",
+    "name": "Rescue Group #31 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00030",
-    "name": "Community Rescuer #031",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00031",
+    "RescuerID": "b6d13eeaedb699c7a58887ef6f7a15a9",
     "name": "Community Rescuer #032",
     "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00032",
+    "RescuerID": "acc3ebc1dbd18f62c3dbc43bbe0d9eb3",
     "name": "Community Rescuer #033",
+    "tier": "Individual Rescuer",
+    "state": "Kedah",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "858fae7f07aa21a16b1db8c4dbd325b2",
+    "name": "Community Rescuer #034",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "7b107e61f7d24a581e46e0abc4d2a7a7",
+    "name": "Rescue Group #35 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00033",
-    "name": "Community Rescuer #034",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00034",
-    "name": "Community Rescuer #035",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00035",
+    "RescuerID": "766e18a2ca80fc62314f885ba1adc149",
     "name": "Community Rescuer #036",
     "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00036",
+    "RescuerID": "426b95ac7611d447835ed0dcd9091837",
     "name": "Community Rescuer #037",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00037",
-    "name": "Community Rescuer #038",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00038",
+    "RescuerID": "fc5771093356d3e273243738cefea43e",
+    "name": "Community Rescuer #038",
+    "tier": "Individual Rescuer",
+    "state": "Negeri Sembilan",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b9cd8d4ce2ad97b62a4058dea615f3db",
     "name": "Community Rescuer #039",
     "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
+    "state": "Johor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00039",
+    "RescuerID": "927f7e760263652f44a7cf68392f571b",
     "name": "Community Rescuer #040",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
@@ -464,199 +320,199 @@
     "verified": false
   },
   {
-    "RescuerID": "IR00040",
+    "RescuerID": "a69009b8d4a64ef8b94ce0ceb10b7b1a",
     "name": "Community Rescuer #041",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00041",
+    "RescuerID": "85a277e719a290dd47a65eef158758a6",
     "name": "Community Rescuer #042",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00042",
+    "RescuerID": "4eff17a8bcd759e6deb34a1bda0e4601",
     "name": "Community Rescuer #043",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
+    "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00043",
+    "RescuerID": "eaad8f97dc1db8c0fb22110c79e3738a",
     "name": "Community Rescuer #044",
     "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": false
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00044",
+    "RescuerID": "c5dd3fa6810843a5806906d1991af7f4",
     "name": "Community Rescuer #045",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00045",
+    "RescuerID": "7377381cd09a1fee3d00085eae27b590",
     "name": "Community Rescuer #046",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Pulau Pinang",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00046",
+    "RescuerID": "50764c8b9cbd1ea6f3adb84cb0d984e1",
     "name": "Community Rescuer #047",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00047",
-    "name": "Community Rescuer #048",
-    "tier": "Individual Rescuer",
     "state": "Perak",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00048",
+    "RescuerID": "3223e1c4cb2bef48823ee5c604b9aa04",
+    "name": "Rescue Group #48 (Pulau Pinang)",
+    "tier": "Verified Rescue Group",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "b80cb80c972053dc49aea0472ef2b547",
     "name": "Community Rescuer #049",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00049",
+    "RescuerID": "1f812902f9c640e3c54f378e55dce01a",
     "name": "Community Rescuer #050",
     "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00050",
+    "RescuerID": "1dd761eed136ce6d10c877782610ec4d",
     "name": "Community Rescuer #051",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00051",
-    "name": "Community Rescuer #052",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
+    "state": "Pahang",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00052",
-    "name": "Community Rescuer #053",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00053",
-    "name": "Community Rescuer #054",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00054",
-    "name": "Community Rescuer #055",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00055",
-    "name": "Community Rescuer #056",
+    "RescuerID": "313b26f708541082eb54f6452fe4d905",
+    "name": "Community Rescuer #052",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00056",
+    "RescuerID": "752444403c2743254403deaeb74f5bc8",
+    "name": "Community Rescuer #053",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "82a678bc8f6d288c58b3faecb9a1f41d",
+    "name": "Community Rescuer #054",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "45aa42f07093ccd89e2489ca8564ff69",
+    "name": "Community Rescuer #055",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "e8b60179614aa81703e01108649313b4",
+    "name": "Community Rescuer #056",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "d05dd451c20887cf4390da631699eae7",
     "name": "Community Rescuer #057",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00057",
+    "RescuerID": "f6588ebd0fae360763afd75b3e858518",
     "name": "Community Rescuer #058",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00058",
+    "RescuerID": "9ed1d5493d223eaa5024c1a031dbc9c2",
     "name": "Community Rescuer #059",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
+    "state": "Negeri Sembilan",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00059",
-    "name": "Community Rescuer #060",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
+    "RescuerID": "cccb18b8f8b81862f9a1ebc65d651d22",
+    "name": "Rescue Group #60 (Pulau Pinang)",
+    "tier": "Verified Rescue Group",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00060",
+    "RescuerID": "f4003af4760ec43e2ce8f35a87a8c0a8",
     "name": "Community Rescuer #061",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00061",
+    "RescuerID": "9b303e4c767224f94c29422e8941851d",
     "name": "Community Rescuer #062",
+    "tier": "Individual Rescuer",
+    "state": "Perak",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "1c7d39af14685b589504096a48bebc33",
+    "name": "Community Rescuer #063",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "d5e53e59305100917c65e7b8c17a192d",
+    "name": "Community Rescuer #064",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00062",
-    "name": "Community Rescuer #063",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00063",
-    "name": "Community Rescuer #064",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00064",
+    "RescuerID": "2240e6913ba227d419c680f2d0ac5898",
     "name": "Community Rescuer #065",
     "tier": "Individual Rescuer",
     "state": "Selangor",
@@ -664,687 +520,687 @@
     "verified": false
   },
   {
-    "RescuerID": "IR00065",
+    "RescuerID": "26d89c8f78d154e7c550438c642ca3d6",
     "name": "Community Rescuer #066",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00066",
-    "name": "Community Rescuer #067",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00067",
-    "name": "Community Rescuer #068",
-    "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00068",
-    "name": "Community Rescuer #069",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00069",
-    "name": "Community Rescuer #070",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00070",
-    "name": "Community Rescuer #071",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00071",
-    "name": "Community Rescuer #072",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00072",
-    "name": "Community Rescuer #073",
+    "RescuerID": "7d6435989d7f2adf802e3ee53709b12c",
+    "name": "Community Rescuer #067",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "state": "Melaka",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00073",
-    "name": "Community Rescuer #074",
+    "RescuerID": "38ad857963032aeabee378ba6865fcae",
+    "name": "Community Rescuer #068",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "8fb29f78b2a935b34a69fdd88bd365d4",
+    "name": "Community Rescuer #069",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "4f6ef36e5384e7bd85a2d52c266e085b",
+    "name": "Community Rescuer #070",
+    "tier": "Individual Rescuer",
+    "state": "Sarawak",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "8c60a00d04e44c997926a3580fd3775f",
+    "name": "Community Rescuer #071",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00074",
+    "RescuerID": "37237ca3633d20c004ec76c0c2ddb4b7",
+    "name": "Rescue Group #72 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "07e43c5d6bec7545908f502d57333c5b",
+    "name": "Community Rescuer #073",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "375b7f4f0f0ee1f108a5209dbd77f545",
+    "name": "Community Rescuer #074",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "f73f65472f74ff3fac06dde0d79551b8",
     "name": "Community Rescuer #075",
     "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00075",
-    "name": "Community Rescuer #076",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00076",
-    "name": "Community Rescuer #077",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00077",
+    "RescuerID": "e533330edf2a23d712a4dc525ad84ce7",
+    "name": "Community Rescuer #076",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "f529053ef625e8990efaab4b0cb8f409",
+    "name": "Community Rescuer #077",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "4e647092d3a619c5c5e3766e6106dd19",
     "name": "Community Rescuer #078",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00078",
+    "RescuerID": "04ed0d986c066df1ed5b30a21bf9b3f4",
     "name": "Community Rescuer #079",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00079",
-    "name": "Community Rescuer #080",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00080",
-    "name": "Community Rescuer #081",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00081",
-    "name": "Community Rescuer #082",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "055ce11dab8268ed78d4843dec12d10d",
+    "name": "Community Rescuer #080",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "844018bf488f35cfa490c6307f710309",
+    "name": "Community Rescuer #081",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00082",
+    "RescuerID": "2d2c610faa103ae8bc8f45278e2d657e",
+    "name": "Community Rescuer #082",
+    "tier": "Individual Rescuer",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "2f7be0f7838675e7a55c83bffe39b133",
     "name": "Community Rescuer #083",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00083",
+    "RescuerID": "5df3653b018645282aa24424f7fa67f1",
     "name": "Community Rescuer #084",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00084",
+    "RescuerID": "ab75efe720368b2a7e1dfcd7643027bf",
     "name": "Community Rescuer #085",
     "tier": "Individual Rescuer",
-    "state": "Johor",
+    "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00085",
+    "RescuerID": "872bf93f37e020681ba32f0477fba35b",
     "name": "Community Rescuer #086",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00086",
-    "name": "Community Rescuer #087",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
+    "RescuerID": "3e7af740ebbb62b9f9263af775d1fa5f",
+    "name": "Rescue Group #87 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00087",
+    "RescuerID": "d57f7ab9ebf8402b686f86ab4bb0d0cb",
     "name": "Community Rescuer #088",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "state": "Perak",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00088",
+    "RescuerID": "f8f5b3fa3e539bc6352582a6503d4567",
     "name": "Community Rescuer #089",
     "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 2500,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00089",
+    "RescuerID": "e03a1162538a0414d6c79823ad6c2744",
     "name": "Community Rescuer #090",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": false
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00090",
+    "RescuerID": "58daf3e7ad33d15f8d5a24c209c290f4",
     "name": "Community Rescuer #091",
     "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1200,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00091",
+    "RescuerID": "0bb1dd282d160b519755466bbbc49eb5",
     "name": "Community Rescuer #092",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00092",
-    "name": "Community Rescuer #093",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00093",
-    "name": "Community Rescuer #094",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00094",
-    "name": "Community Rescuer #095",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00095",
-    "name": "Community Rescuer #096",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00096",
-    "name": "Community Rescuer #097",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00097",
-    "name": "Community Rescuer #098",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00098",
-    "name": "Community Rescuer #099",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00099",
-    "name": "Community Rescuer #100",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00100",
-    "name": "Community Rescuer #101",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00101",
-    "name": "Community Rescuer #102",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00102",
-    "name": "Community Rescuer #103",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00103",
-    "name": "Community Rescuer #104",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00104",
-    "name": "Community Rescuer #105",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00105",
-    "name": "Community Rescuer #106",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00106",
-    "name": "Community Rescuer #107",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00107",
-    "name": "Community Rescuer #108",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00108",
-    "name": "Community Rescuer #109",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00109",
-    "name": "Community Rescuer #110",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00110",
-    "name": "Community Rescuer #111",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00111",
-    "name": "Community Rescuer #112",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00112",
-    "name": "Community Rescuer #113",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00113",
-    "name": "Community Rescuer #114",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00114",
-    "name": "Community Rescuer #115",
     "tier": "Individual Rescuer",
     "state": "Kedah",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00115",
-    "name": "Community Rescuer #116",
+    "RescuerID": "2a3357d5dd45a7a34d1c72d000d95d16",
+    "name": "Community Rescuer #093",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "cb94cea23e4b33630033cc096dac369c",
+    "name": "Community Rescuer #094",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00116",
-    "name": "Community Rescuer #117",
+    "RescuerID": "ba95caa959cea1a5ebd6a59b3e147f7a",
+    "name": "Community Rescuer #095",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "6f40a7acfad5cc0bb3e44591ea446c05",
+    "name": "Community Rescuer #096",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "4354dd73f61d288d93219b026725ec3b",
+    "name": "Community Rescuer #097",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "7e1f9582696d7b7875793f964c31f80f",
+    "name": "Community Rescuer #098",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "d9a2ed98d8f3b3f246418978a3cfb805",
+    "name": "Community Rescuer #099",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "242b06e45e5ebe8fe01d124846600cc1",
+    "name": "Community Rescuer #100",
     "tier": "Individual Rescuer",
     "state": "Pulau Pinang",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "9ae807946a63565d6c225c66b5dc4979",
+    "name": "Community Rescuer #101",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "ade757afc628d15ecb729163176dda69",
+    "name": "Community Rescuer #102",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "54f6b684b4a11f79c6fe5160add70882",
+    "name": "Community Rescuer #103",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "8b6c5cd067ada5f54ca5ffc7f7b5d896",
+    "name": "Rescue Group #104 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00117",
+    "RescuerID": "5a60b3e485efdf4a18344c4cf14d02eb",
+    "name": "Community Rescuer #105",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "fa90fa5b1ee11c86938398b60abc32cb",
+    "name": "Partner Shelter #106 (Selangor)",
+    "tier": "Verified Shelter",
+    "state": "Selangor",
+    "monthly_cap_myr": 12000,
+    "verified": true
+  },
+  {
+    "RescuerID": "37c122a1f15a45ae8ea56b0872fd6419",
+    "name": "Community Rescuer #107",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "e62135526c27156b8479420aad166317",
+    "name": "Rescue Group #108 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "3efa10684ab66aecdb5e468cf025c4db",
+    "name": "Community Rescuer #109",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "8f955b588a9e571d8e267cd73cdd8a45",
+    "name": "Community Rescuer #110",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "aba4fa017f6fed8f56c04d1251cdfafc",
+    "name": "Community Rescuer #111",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b83809ffc5d8bd46aedc932b4c7e7b21",
+    "name": "Community Rescuer #112",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b584b26e7528a35ed9cf212014f6be5f",
+    "name": "Community Rescuer #113",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "9b406f88b40572f4d3d51304d13f5b47",
+    "name": "Community Rescuer #114",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "93dfc7e5d65f9772958c411eb3a8b53f",
+    "name": "Community Rescuer #115",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "a042471e0f43f2cf707104a1a138a7df",
+    "name": "Partner Shelter #116 (Selangor)",
+    "tier": "Verified Shelter",
+    "state": "Selangor",
+    "monthly_cap_myr": 12000,
+    "verified": true
+  },
+  {
+    "RescuerID": "d372aa7115ee3c2e5e4796462dec984b",
+    "name": "Rescue Group #117 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "4cba154f146013bca8276006203464ef",
     "name": "Community Rescuer #118",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "c00756f2bdd8fa88fc9f07a8309f7d5d",
+    "name": "Partner Shelter #119 (Kuala Lumpur)",
+    "tier": "Verified Shelter",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 12000,
     "verified": true
   },
   {
-    "RescuerID": "IR00118",
-    "name": "Community Rescuer #119",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00119",
+    "RescuerID": "46095ff3eac10a950335a78f1afbbb9e",
     "name": "Community Rescuer #120",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00120",
-    "name": "Community Rescuer #121",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00121",
+    "RescuerID": "aa66486163b6cbc25ea62a34b11c9b91",
+    "name": "Partner Shelter #121 (Selangor)",
+    "tier": "Verified Shelter",
+    "state": "Selangor",
+    "monthly_cap_myr": 12000,
+    "verified": true
+  },
+  {
+    "RescuerID": "1dd0a4a52d961d28e0a0c083019034c6",
     "name": "Community Rescuer #122",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00122",
+    "RescuerID": "3b4eefa2ea39e2363ef3d835499f2da1",
     "name": "Community Rescuer #123",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": false
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00123",
+    "RescuerID": "3cbc984ba28c0c3bcc80e090f9c71d2b",
     "name": "Community Rescuer #124",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00124",
-    "name": "Community Rescuer #125",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00125",
-    "name": "Community Rescuer #126",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "e2caefdbb08e77c473b99a6ad9b0e960",
+    "name": "Community Rescuer #125",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "3e433618654eb478c2212a859902c975",
+    "name": "Community Rescuer #126",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00126",
+    "RescuerID": "650916f146e9e9173e15e7a12488e9ad",
     "name": "Community Rescuer #127",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00127",
+    "RescuerID": "5656b8cd42b81b815a5a5c0bbbc3ff7d",
     "name": "Community Rescuer #128",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00128",
+    "RescuerID": "c76cb0ef4d1376476d823d0e77546335",
     "name": "Community Rescuer #129",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00129",
+    "RescuerID": "da6c64c056c070bbb5f840d5e233b581",
     "name": "Community Rescuer #130",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00130",
+    "RescuerID": "88cdead4e847cdbc01bc63a3dba765cb",
     "name": "Community Rescuer #131",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00131",
-    "name": "Community Rescuer #132",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00132",
-    "name": "Community Rescuer #133",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00133",
-    "name": "Community Rescuer #134",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00134",
+    "RescuerID": "a7c3c61333e6cb2c5230a14bdf4deafc",
+    "name": "Community Rescuer #132",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "0fabe9843b642bfa9156250a655e07f5",
+    "name": "Community Rescuer #133",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "adafce0d3647f6e39e3a0c077403960e",
+    "name": "Community Rescuer #134",
+    "tier": "Individual Rescuer",
+    "state": "Pahang",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "0c4fd3495a2afe8d83ab6b1408240ea0",
     "name": "Community Rescuer #135",
     "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
+    "state": "Perak",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00135",
+    "RescuerID": "0f88833cac0568b2ffe27b3db771ae00",
     "name": "Community Rescuer #136",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00136",
+    "RescuerID": "dfe4060eb622af15ee731ac38631868d",
     "name": "Community Rescuer #137",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00137",
-    "name": "Community Rescuer #138",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00138",
+    "RescuerID": "0e8af279fa3d9779fb1d38f14b111e24",
+    "name": "Community Rescuer #138",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "42a16b7eb4986142c6a2fc501f1724af",
     "name": "Community Rescuer #139",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00139",
-    "name": "Community Rescuer #140",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00140",
-    "name": "Community Rescuer #141",
-    "tier": "Individual Rescuer",
+    "RescuerID": "45913f9a39b989a7c554be66403f0d45",
+    "name": "Rescue Group #140 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": false
+    "monthly_cap_myr": 6000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00141",
+    "RescuerID": "efa9a4be1e2e903503540f01db1766f3",
+    "name": "Rescue Group #141 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "0f546b6824512624be152dbf5ffaedf9",
     "name": "Community Rescuer #142",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00142",
+    "RescuerID": "f4e96cda301914d3a050bc1a938bf94c",
     "name": "Community Rescuer #143",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00143",
+    "RescuerID": "6517b07700d697ee7b889d699dfc8a16",
     "name": "Community Rescuer #144",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "78ec79634d350f6850fdd4a335cab431",
+    "name": "Rescue Group #145 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00144",
-    "name": "Community Rescuer #145",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00145",
+    "RescuerID": "b785d9d3abe76a4d5ac3e285cebef578",
     "name": "Community Rescuer #146",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00146",
-    "name": "Community Rescuer #147",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00147",
-    "name": "Community Rescuer #148",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
+    "RescuerID": "c19fc47db363e9ac131d0ecbf25b9839",
+    "name": "Rescue Group #147 (Negeri Sembilan)",
+    "tier": "Verified Rescue Group",
+    "state": "Negeri Sembilan",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00148",
+    "RescuerID": "1d3441a8f19d8fc42969688b4d2be2f6",
+    "name": "Rescue Group #148 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "852d24e6372668682f863f61d499d4cf",
     "name": "Community Rescuer #149",
     "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00149",
-    "name": "Community Rescuer #150",
-    "tier": "Individual Rescuer",
+    "RescuerID": "88da1210e021a5cf43480b074778f3bc",
+    "name": "Rescue Group #150 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00150",
+    "RescuerID": "0903d6891d3eb9eace76eaef3a31dcdc",
     "name": "Community Rescuer #151",
     "tier": "Individual Rescuer",
     "state": "Selangor",
@@ -1352,743 +1208,743 @@
     "verified": false
   },
   {
-    "RescuerID": "IR00151",
+    "RescuerID": "c4bc4a9f514938c2dbe222bbda4a5996",
     "name": "Community Rescuer #152",
     "tier": "Individual Rescuer",
-    "state": "Johor",
+    "state": "Perak",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00152",
-    "name": "Community Rescuer #153",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00153",
-    "name": "Community Rescuer #154",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00154",
-    "name": "Community Rescuer #155",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00155",
+    "RescuerID": "2864803699884df90ac135583b02ec70",
+    "name": "Rescue Group #153 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "2a0a7d81e7c3e8bd60f5bccd96e14977",
+    "name": "Community Rescuer #154",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "3442ec46dd66dd22d06e41da3b41de0f",
+    "name": "Community Rescuer #155",
+    "tier": "Individual Rescuer",
+    "state": "Johor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "23179cd0350f87314b0683bf9bd1d033",
     "name": "Community Rescuer #156",
     "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00156",
+    "RescuerID": "0a6dda5fb471f2abece20db3351cc147",
     "name": "Community Rescuer #157",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00157",
+    "RescuerID": "9b377970a3f31a324a8886af9ff9c464",
     "name": "Community Rescuer #158",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00158",
+    "RescuerID": "2ebac67d1aac94488703313d85406c7f",
     "name": "Community Rescuer #159",
     "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00159",
+    "RescuerID": "db37468644b7600f55f9c0bab40acf59",
     "name": "Community Rescuer #160",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00160",
+    "RescuerID": "cdf3d43000aa26a8d510e149070a6fba",
     "name": "Community Rescuer #161",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00161",
-    "name": "Community Rescuer #162",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00162",
-    "name": "Community Rescuer #163",
-    "tier": "Individual Rescuer",
-    "state": "Sarawak",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00163",
-    "name": "Community Rescuer #164",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00164",
-    "name": "Community Rescuer #165",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00165",
-    "name": "Community Rescuer #166",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00166",
-    "name": "Community Rescuer #167",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00167",
-    "name": "Community Rescuer #168",
+    "RescuerID": "21ede361c0d02607827eb853f6126a46",
+    "name": "Community Rescuer #162",
     "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1200,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00168",
-    "name": "Community Rescuer #169",
+    "RescuerID": "470158d6bfd70b6213fa3ee90e7d6bfb",
+    "name": "Community Rescuer #163",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00169",
-    "name": "Community Rescuer #170",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
     "verified": false
   },
   {
-    "RescuerID": "IR00170",
+    "RescuerID": "e5f791909629e34d5dcef44bbaf3da37",
+    "name": "Rescue Group #164 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "028d3698b257790e39cee7f18e7851a6",
+    "name": "Community Rescuer #165",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "0d635cb75d7c48b2da9fa0e47390b3aa",
+    "name": "Community Rescuer #166",
+    "tier": "Individual Rescuer",
+    "state": "Negeri Sembilan",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "2fd71579abb6b187630197e7d5b3f1db",
+    "name": "Community Rescuer #167",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "5ae7fc4eea44360f22dc72156470e248",
+    "name": "Community Rescuer #168",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "9682a137d7681d71352cd2856c0f65c5",
+    "name": "Community Rescuer #169",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "bdc8eca0f1762ecfa410dda27aaad8a8",
+    "name": "Community Rescuer #170",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "bfa8d32cc12199d2eab33057963bae7c",
     "name": "Community Rescuer #171",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00171",
-    "name": "Community Rescuer #172",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00172",
-    "name": "Community Rescuer #173",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 2500,
     "verified": false
   },
   {
-    "RescuerID": "IR00173",
-    "name": "Community Rescuer #174",
+    "RescuerID": "f15892ca43a37f3af330ee1f32a04e45",
+    "name": "Community Rescuer #172",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b990f8dcaa97abbc385bb78ff772ea84",
+    "name": "Community Rescuer #173",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00174",
-    "name": "Community Rescuer #175",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "RescuerID": "4f730224c4425d230360cd399ff6cf13",
+    "name": "Rescue Group #174 (Pulau Pinang)",
+    "tier": "Verified Rescue Group",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00175",
+    "RescuerID": "51e1be357201ac5c9ee758096546f846",
+    "name": "Rescue Group #175 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "27083c7f0a040994ca84395f4b17d80b",
     "name": "Community Rescuer #176",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00176",
-    "name": "Community Rescuer #177",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00177",
+    "RescuerID": "a91c38982781d1708e533308a719b5b7",
+    "name": "Community Rescuer #177",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "2cc3d74ea93e3358a66c20573da796ce",
     "name": "Community Rescuer #178",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00178",
+    "RescuerID": "badb50288865ee2a4cf75a5909f34301",
     "name": "Community Rescuer #179",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00179",
-    "name": "Community Rescuer #180",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00180",
-    "name": "Community Rescuer #181",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00181",
-    "name": "Community Rescuer #182",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00182",
-    "name": "Community Rescuer #183",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00183",
-    "name": "Community Rescuer #184",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00184",
-    "name": "Community Rescuer #185",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00185",
-    "name": "Community Rescuer #186",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00186",
-    "name": "Community Rescuer #187",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00187",
-    "name": "Community Rescuer #188",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00188",
-    "name": "Community Rescuer #189",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00189",
-    "name": "Community Rescuer #190",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00190",
-    "name": "Community Rescuer #191",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00191",
-    "name": "Community Rescuer #192",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00192",
-    "name": "Community Rescuer #193",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00193",
-    "name": "Community Rescuer #194",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00194",
-    "name": "Community Rescuer #195",
     "tier": "Individual Rescuer",
     "state": "Johor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00195",
-    "name": "Community Rescuer #196",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
     "verified": false
   },
   {
-    "RescuerID": "IR00196",
+    "RescuerID": "f971a5beed8be1642809257985dfd72c",
+    "name": "Community Rescuer #180",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "db074452bb73381b1236337fbe9a5038",
+    "name": "Community Rescuer #181",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "001e42763024f9d4abe31e79472b1827",
+    "name": "Rescue Group #182 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "2e53c8cd2454a77eb195a039ee28b8f6",
+    "name": "Rescue Group #183 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "86411dd385306b62303adc8fe61430c6",
+    "name": "Community Rescuer #184",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "6eb1c50e6dc2cc7792bf856a19d54b48",
+    "name": "Community Rescuer #185",
+    "tier": "Individual Rescuer",
+    "state": "Kedah",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "60689896aa0edff3a4f05b890bdafd26",
+    "name": "Rescue Group #186 (Perak)",
+    "tier": "Verified Rescue Group",
+    "state": "Perak",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "746e3812f14e3bf226b28e92a6b9c75c",
+    "name": "Community Rescuer #187",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "7f74401ff1a7ca18737bc527ccf23a45",
+    "name": "Rescue Group #188 (Pulau Pinang)",
+    "tier": "Verified Rescue Group",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "5e673852223d3ca41989ad40225057c0",
+    "name": "Community Rescuer #189",
+    "tier": "Individual Rescuer",
+    "state": "Negeri Sembilan",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "482efd678dd408408d729c96cb94aa0a",
+    "name": "Community Rescuer #190",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "d21f689eab9b3faa1b738ecc836b4b36",
+    "name": "Community Rescuer #191",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "7ed6d84e2e6879245e55447aee39c328",
+    "name": "Partner Shelter #192 (Pulau Pinang)",
+    "tier": "Verified Shelter",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 12000,
+    "verified": true
+  },
+  {
+    "RescuerID": "74fc9ca13075f49be3ba61424c8c7fdc",
+    "name": "Community Rescuer #193",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "d049b23cb802e2bb62ee311348babd47",
+    "name": "Community Rescuer #194",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "ca45d0b86d91bcf31881760bf7cf725a",
+    "name": "Community Rescuer #195",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "45fdc0a2429b64aefd7b0533987bdb4f",
+    "name": "Community Rescuer #196",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "dc51b21ebd3625e862bbd05865ebd3fe",
     "name": "Community Rescuer #197",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00197",
+    "RescuerID": "826560f9b7d4011c5f5eec6cab575b23",
     "name": "Community Rescuer #198",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00198",
+    "RescuerID": "804a3c13bf39ea06191d8e6bf2d3939f",
     "name": "Community Rescuer #199",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00199",
-    "name": "Community Rescuer #200",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00200",
-    "name": "Community Rescuer #201",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "caec5f11bed790c4ba4f4f7b32a38378",
+    "name": "Rescue Group #200 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00201",
+    "RescuerID": "b770bac0ca797cf1433c48a35d30c4cb",
+    "name": "Partner Shelter #201 (Kuala Lumpur)",
+    "tier": "Verified Shelter",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 12000,
+    "verified": true
+  },
+  {
+    "RescuerID": "795825f1e73fb5d706fa125d6d94d260",
     "name": "Community Rescuer #202",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00202",
-    "name": "Community Rescuer #203",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
     "verified": false
   },
   {
-    "RescuerID": "IR00203",
+    "RescuerID": "f1ef4bef6ae16604d7a9025549d267e9",
+    "name": "Community Rescuer #203",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "370dba053360aeac8554b83bc5e73f7f",
     "name": "Community Rescuer #204",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00204",
+    "RescuerID": "fc7d315a17b33e3b54d09a1afd742ced",
     "name": "Community Rescuer #205",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00205",
+    "RescuerID": "5a1920fdeae65ecb60a3dfa6535fa92f",
     "name": "Community Rescuer #206",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00206",
-    "name": "Community Rescuer #207",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00207",
-    "name": "Community Rescuer #208",
-    "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00208",
-    "name": "Community Rescuer #209",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "fd970cc91d06d82eebf046340137b272",
+    "name": "Partner Shelter #207 (Pulau Pinang)",
+    "tier": "Verified Shelter",
+    "state": "Pulau Pinang",
+    "monthly_cap_myr": 12000,
     "verified": true
   },
   {
-    "RescuerID": "IR00209",
+    "RescuerID": "ffe9d666deaad333538c341dc3a39d9a",
+    "name": "Community Rescuer #208",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "46c0b9faa6eff3646d7a67e55aa14c52",
+    "name": "Community Rescuer #209",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "679e1d12621d45c32795128e6641d037",
     "name": "Community Rescuer #210",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00210",
+    "RescuerID": "119755bd5cf423fb4a0fb31ebea93ccd",
     "name": "Community Rescuer #211",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00211",
+    "RescuerID": "4805fc2d710a7b2b7610f24373e9ca41",
     "name": "Community Rescuer #212",
     "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00212",
-    "name": "Community Rescuer #213",
-    "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 1800,
+    "RescuerID": "db784cbcf321e1d8856b312638b94113",
+    "name": "Rescue Group #213 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00213",
+    "RescuerID": "c64184145e214af56e4a91decc30ea54",
     "name": "Community Rescuer #214",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00214",
+    "RescuerID": "d2a7c2889579271a07100d5668f5cf8f",
     "name": "Community Rescuer #215",
     "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1200,
+    "state": "Pahang",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00215",
+    "RescuerID": "224106451938bae3223cf927c7d0a325",
     "name": "Community Rescuer #216",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00216",
-    "name": "Community Rescuer #217",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00217",
-    "name": "Community Rescuer #218",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00218",
+    "RescuerID": "133c205139e3cc3c03994933afc93a28",
+    "name": "Community Rescuer #217",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "7a287c3f9067d47b4ccc7bb95bf7d343",
+    "name": "Community Rescuer #218",
+    "tier": "Individual Rescuer",
+    "state": "Terengganu",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "3463c003d5accdea46cd75bcb6d52229",
     "name": "Community Rescuer #219",
     "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00219",
+    "RescuerID": "84c5db88b1d855ffc42615c133f5dd9e",
     "name": "Community Rescuer #220",
     "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00220",
+    "RescuerID": "9e5b5dca43fbd39af3d5b885a8a1050c",
     "name": "Community Rescuer #221",
     "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1200,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00221",
+    "RescuerID": "3234d32fcad5a72fc85ed5a233d8c93f",
     "name": "Community Rescuer #222",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
-    "verified": true
+    "verified": false
   },
   {
-    "RescuerID": "IR00222",
+    "RescuerID": "9e16f93b372ca53a50a947774a00276d",
     "name": "Community Rescuer #223",
     "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00223",
+    "RescuerID": "86f9dd3d596a0df3928b38be2e887407",
     "name": "Community Rescuer #224",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00224",
-    "name": "Community Rescuer #225",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
+    "RescuerID": "22d9e67d412f25866e09f2c098a6ebef",
+    "name": "Rescue Group #225 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00225",
-    "name": "Community Rescuer #226",
-    "tier": "Individual Rescuer",
+    "RescuerID": "dd7e4618761fb9c590572a6a95cf8df8",
+    "name": "Rescue Group #226 (Selangor)",
+    "tier": "Verified Rescue Group",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
+    "monthly_cap_myr": 6000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00226",
+    "RescuerID": "d0b009afccc6966feda3f614dfe860d8",
     "name": "Community Rescuer #227",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00227",
-    "name": "Community Rescuer #228",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00228",
-    "name": "Community Rescuer #229",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00229",
-    "name": "Community Rescuer #230",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00230",
-    "name": "Community Rescuer #231",
-    "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00231",
-    "name": "Community Rescuer #232",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00232",
+    "RescuerID": "78b7aad9afbcbf8e4cae53c3e2429844",
+    "name": "Community Rescuer #228",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "c6ac0b0518406939d3fef6579adf1a8d",
+    "name": "Community Rescuer #229",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "fd03fd9f89f386348188724b5a57d5c2",
+    "name": "Community Rescuer #230",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "2ed5e6622e8d49859f21f05895acbb02",
+    "name": "Rescue Group #231 (Kuala Lumpur)",
+    "tier": "Verified Rescue Group",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 6000,
+    "verified": true
+  },
+  {
+    "RescuerID": "bfb4f0a4616f4b658ba173f4d0d4a32d",
+    "name": "Community Rescuer #232",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "dd4e471fd184fbb112238745f3bf8c75",
     "name": "Community Rescuer #233",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00233",
-    "name": "Community Rescuer #234",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00234",
-    "name": "Community Rescuer #235",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00235",
-    "name": "Community Rescuer #236",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00236",
-    "name": "Community Rescuer #237",
+    "RescuerID": "1bb0989f0cf923160200220f240e15e1",
+    "name": "Community Rescuer #234",
     "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00237",
+    "RescuerID": "14f9c3282bb0facb0781062a2efe8382",
+    "name": "Community Rescuer #235",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "20d6dc896f0849c24048015adfa5cdaa",
+    "name": "Community Rescuer #236",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "5cbcb5991ce0a46ff69fc8b8d45566e5",
+    "name": "Community Rescuer #237",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "7821aebf01fa449f310b8d34a9420bae",
     "name": "Community Rescuer #238",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00238",
+    "RescuerID": "e77b38ed134d5a302f5bdd9b162d3679",
     "name": "Community Rescuer #239",
     "tier": "Individual Rescuer",
-    "state": "Sarawak",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00239",
+    "RescuerID": "e9015743697cae333edb6a1adb0c4fd7",
     "name": "Community Rescuer #240",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00240",
+    "RescuerID": "7d70f839b2a85b6f08fe0145c846c4de",
     "name": "Community Rescuer #241",
     "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00241",
+    "RescuerID": "6588efd43dfb821d7da7a4a6969bd5f6",
     "name": "Community Rescuer #242",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00242",
+    "RescuerID": "bddab78d3792b94011d5795cbf455a9c",
     "name": "Community Rescuer #243",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00243",
+    "RescuerID": "6eaa92fc1ed51fab37780b19b7f81e0d",
     "name": "Community Rescuer #244",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
@@ -2096,611 +1952,155 @@
     "verified": false
   },
   {
-    "RescuerID": "IR00244",
+    "RescuerID": "086b127285cf268a1bff66683bf8a9c6",
     "name": "Community Rescuer #245",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "7554c021369141293bf535340069430e",
+    "name": "Community Rescuer #246",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00245",
-    "name": "Community Rescuer #246",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00246",
+    "RescuerID": "262fa0985473565b5188621512540e9a",
     "name": "Community Rescuer #247",
     "tier": "Individual Rescuer",
     "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00247",
+    "RescuerID": "20dda6ebaa2b05f660427356963a024d",
     "name": "Community Rescuer #248",
     "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1200,
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00248",
+    "RescuerID": "b8792a937a6365d18517284cc78b75fc",
     "name": "Community Rescuer #249",
     "tier": "Individual Rescuer",
     "state": "Selangor",
     "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "1e0b5a458b5b77f5af581d57ebf570b3",
+    "name": "Community Rescuer #250",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
     "verified": true
   },
   {
-    "RescuerID": "IR00249",
-    "name": "Community Rescuer #250",
+    "RescuerID": "c6f77cef8408090fe952cd88d01be7d4",
+    "name": "Community Rescuer #251",
     "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
+    "state": "Selangor",
     "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00250",
-    "name": "Community Rescuer #251",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00251",
+    "RescuerID": "0fe2f817659a685538bbbf5c90b7b8b7",
     "name": "Community Rescuer #252",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00252",
-    "name": "Community Rescuer #253",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00253",
-    "name": "Community Rescuer #254",
-    "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00254",
-    "name": "Community Rescuer #255",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00255",
-    "name": "Community Rescuer #256",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00256",
-    "name": "Community Rescuer #257",
+    "RescuerID": "db5cd819dc1df7f26e2b8fbb1878847f",
+    "name": "Community Rescuer #253",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 1800,
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "167119eeb94dec6c615c602952c527c8",
+    "name": "Rescue Group #254 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00257",
+    "RescuerID": "920d8cc91447e6c6b7c817b399b760ce",
+    "name": "Community Rescuer #255",
+    "tier": "Individual Rescuer",
+    "state": "Selangor",
+    "monthly_cap_myr": 2000,
+    "verified": true
+  },
+  {
+    "RescuerID": "ae074639038d443b2e63d09dc09f7b81",
+    "name": "Community Rescuer #256",
+    "tier": "Individual Rescuer",
+    "state": "Perak",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "097c61463d3db23962a3c2ee56e16719",
+    "name": "Community Rescuer #257",
+    "tier": "Individual Rescuer",
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
+  },
+  {
+    "RescuerID": "b9579ef185c102ead45bda8bfcdeee45",
     "name": "Community Rescuer #258",
     "tier": "Individual Rescuer",
     "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00258",
+    "RescuerID": "21bc494242cec7d5167c57647a676dec",
     "name": "Community Rescuer #259",
     "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 1200,
+    "verified": false
   },
   {
-    "RescuerID": "IR00259",
+    "RescuerID": "354bcbbb2e538d35475bd1d4023fb7ca",
     "name": "Community Rescuer #260",
     "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1800,
+    "state": "Selangor",
+    "monthly_cap_myr": 1200,
     "verified": false
   },
   {
-    "RescuerID": "IR00260",
-    "name": "Community Rescuer #261",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
+    "RescuerID": "5788b8639ed178795510a8cbe72ccc28",
+    "name": "Rescue Group #261 (Selangor)",
+    "tier": "Verified Rescue Group",
+    "state": "Selangor",
+    "monthly_cap_myr": 6000,
     "verified": true
   },
   {
-    "RescuerID": "IR00261",
+    "RescuerID": "59de2a27de0d45ad9a3c3b21f618065b",
     "name": "Community Rescuer #262",
     "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1200,
-    "verified": false
+    "state": "Kuala Lumpur",
+    "monthly_cap_myr": 2000,
+    "verified": true
   },
   {
-    "RescuerID": "IR00262",
+    "RescuerID": "4f04b27225bb8df06a0a4417b81c2d1c",
     "name": "Community Rescuer #263",
     "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00263",
-    "name": "Community Rescuer #264",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00264",
-    "name": "Community Rescuer #265",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1200,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00265",
-    "name": "Community Rescuer #266",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00266",
-    "name": "Community Rescuer #267",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00267",
-    "name": "Community Rescuer #268",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00268",
-    "name": "Community Rescuer #269",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00269",
-    "name": "Community Rescuer #270",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00270",
-    "name": "Community Rescuer #271",
-    "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00271",
-    "name": "Community Rescuer #272",
-    "tier": "Individual Rescuer",
     "state": "Melaka",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00272",
-    "name": "Community Rescuer #273",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00273",
-    "name": "Community Rescuer #274",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
     "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00274",
-    "name": "Community Rescuer #275",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00275",
-    "name": "Community Rescuer #276",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00276",
-    "name": "Community Rescuer #277",
-    "tier": "Individual Rescuer",
-    "state": "Kedah",
-    "monthly_cap_myr": 1800,
     "verified": false
-  },
-  {
-    "RescuerID": "IR00277",
-    "name": "Community Rescuer #278",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00278",
-    "name": "Community Rescuer #279",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00279",
-    "name": "Community Rescuer #280",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00280",
-    "name": "Community Rescuer #281",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00281",
-    "name": "Community Rescuer #282",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00282",
-    "name": "Community Rescuer #283",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00283",
-    "name": "Community Rescuer #284",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00284",
-    "name": "Community Rescuer #285",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00285",
-    "name": "Community Rescuer #286",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00286",
-    "name": "Community Rescuer #287",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00287",
-    "name": "Community Rescuer #288",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00288",
-    "name": "Community Rescuer #289",
-    "tier": "Individual Rescuer",
-    "state": "Negeri Sembilan",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00289",
-    "name": "Community Rescuer #290",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00290",
-    "name": "Community Rescuer #291",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00291",
-    "name": "Community Rescuer #292",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00292",
-    "name": "Community Rescuer #293",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00293",
-    "name": "Community Rescuer #294",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00294",
-    "name": "Community Rescuer #295",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00295",
-    "name": "Community Rescuer #296",
-    "tier": "Individual Rescuer",
-    "state": "Pahang",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00296",
-    "name": "Community Rescuer #297",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00297",
-    "name": "Community Rescuer #298",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00298",
-    "name": "Community Rescuer #299",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00299",
-    "name": "Community Rescuer #300",
-    "tier": "Individual Rescuer",
-    "state": "Melaka",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00300",
-    "name": "Community Rescuer #301",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00301",
-    "name": "Community Rescuer #302",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00302",
-    "name": "Community Rescuer #303",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00303",
-    "name": "Community Rescuer #304",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00304",
-    "name": "Community Rescuer #305",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00305",
-    "name": "Community Rescuer #306",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00306",
-    "name": "Community Rescuer #307",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00307",
-    "name": "Community Rescuer #308",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00308",
-    "name": "Community Rescuer #309",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00309",
-    "name": "Community Rescuer #310",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00310",
-    "name": "Community Rescuer #311",
-    "tier": "Individual Rescuer",
-    "state": "Pulau Pinang",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00311",
-    "name": "Community Rescuer #312",
-    "tier": "Individual Rescuer",
-    "state": "Sabah",
-    "monthly_cap_myr": 1800,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00312",
-    "name": "Community Rescuer #313",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00313",
-    "name": "Community Rescuer #314",
-    "tier": "Individual Rescuer",
-    "state": "Kuala Lumpur",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00314",
-    "name": "Community Rescuer #315",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00315",
-    "name": "Community Rescuer #316",
-    "tier": "Individual Rescuer",
-    "state": "Perak",
-    "monthly_cap_myr": 1800,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00316",
-    "name": "Community Rescuer #317",
-    "tier": "Individual Rescuer",
-    "state": "Johor",
-    "monthly_cap_myr": 2500,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00317",
-    "name": "Community Rescuer #318",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 2500,
-    "verified": false
-  },
-  {
-    "RescuerID": "IR00318",
-    "name": "Community Rescuer #319",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1200,
-    "verified": true
-  },
-  {
-    "RescuerID": "IR00319",
-    "name": "Community Rescuer #320",
-    "tier": "Individual Rescuer",
-    "state": "Selangor",
-    "monthly_cap_myr": 1800,
-    "verified": true
   }
 ]

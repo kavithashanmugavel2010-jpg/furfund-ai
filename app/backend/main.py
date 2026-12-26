@@ -55,11 +55,11 @@ DIST_DIR = ROOT / "app" / "frontend" / "dist"
 
 
 def _resolve_seed_file(filename: str) -> Path:
-    """Prefer ./data/raw/<filename> locally; fall back to bundled ./app/backend/seed/<filename> in Docker."""
-    raw_candidate = RAW_DIR / filename
-    if raw_candidate.exists():
-        return raw_candidate
-    return SEED_DIR / filename
+    """Prefer clean non-PII bundled ./app/backend/seed/<filename>; fall back to ./data/raw/<filename>."""
+    seed_candidate = SEED_DIR / filename
+    if seed_candidate.exists():
+        return seed_candidate
+    return RAW_DIR / filename
 
 
 SHELTERS_SEED = _resolve_seed_file("shelters_seed.json")
@@ -292,6 +292,14 @@ def on_startup() -> None:
     if m_path.exists():
         with open(m_path, "r", encoding="utf-8") as f:
             state.metrics_report = json.load(f)
+    breed_labels_path = _resolve_seed_file("BreedLabels.csv")
+    if breed_labels_path.exists():
+        try:
+            bdf = pd.read_csv(breed_labels_path)
+            for _, br in bdf.iterrows():
+                BREED_LABELS[int(br["BreedID"])] = str(br["BreedName"])
+        except Exception:
+            pass
     if SHELTERS_SEED.exists():
         with open(SHELTERS_SEED, "r", encoding="utf-8") as f:
             state.shelters_map = {s["RescuerID"]: s for s in json.load(f)}

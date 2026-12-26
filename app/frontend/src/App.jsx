@@ -298,7 +298,7 @@ export default function App() {
       <main className="container">
         <div className="provenance-banner">
           <span>
-            <strong>Sandbox & Provenance Notice:</strong> Running on schema-matched synthetic PetFinder.my datasets (zero live scraping) and simulated FPX/card checkout.
+            <strong>Competition & Sandbox Notice:</strong> Models trained on official <strong>PetFinder.my – AI Fur Good</strong> Kaggle datasets (zero live scraping). Checkouts run in simulated FPX/card sandbox mode.
           </span>
           <span className="badge badge-brand">Hosting Target: &lt;$5 / mo / 1k MAU</span>
         </div>
@@ -879,7 +879,7 @@ export default function App() {
                       <strong>
                         {(Object.values(metricsInfo.model_sizes_kb || {}).reduce((a, b) => a + b, 0) / 1024).toFixed(2)} MB
                       </strong>{' '}
-                      (budget &lt; 15 MB) · Provenance: <code>synthetic_fallback</code>
+                      (budget &lt; 15 MB) · Data: <code>{metricsInfo.report.data_provenance || 'petfinder_ai_fur_good'}</code>
                     </p>
                     <div className="table-wrap">
                       <table>

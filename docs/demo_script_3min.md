@@ -49,4 +49,4 @@
 ### [2:30 – 2:45] Closing & Call to Action (15s)
 **Visual:** Scroll briefly to **Exported Model Metrics (No Leakage CV)** table, then pause cleanly on the FurFund AI header.  
 **Voiceover:**  
-> "Our reproducible notebook validates Model A by strict `RescuerID` grouping and honestly chooses simpler Ridge over LightGBM where it beats it on CV. FurFund AI is ready to drop straight onto PetFinder.my—helping overlooked pets get funded, healthier, and home faster. Thank you!"
+> "Our reproducible notebook validates Model A across 14,993 real PetFinder.my listings by strict `RescuerID` grouping—with zero leakage—and beats every Pawpularity baseline on 9,912 real photos using sub-megabyte CPU models. FurFund AI is ready to drop straight onto PetFinder.my—helping overlooked pets get funded, healthier, and home faster. Thank you!"
