@@ -1,6 +1,8 @@
 # FurFund AI: Zero-GPU Digital Care Bounties for Overlooked Shelter Pets
 
 **Track:** *PetFinder.my – AI Fur Good* ($50,000 Main Track & $5,000 Budget Deployment Award)  
+**Live Demo:** https://furfund-ai.onrender.com  
+**Public Repo (MIT):** https://github.com/kavithashanmugavel2010-jpg/furfund-ai  
 **Stack:** LightGBM + Ridge + OpenCV + FastAPI + React/Vite + SQLite (100% CPU, <$5/month per 1,000 MAU)  
 **Data:** Official Kaggle `petfinder-ai-fur-good` starter datasets (`14,993` Adoption listings, `5,595` unique `RescuerID`s, `9,912` Pawpularity listings + real training JPEGs; zero live scraping).
 

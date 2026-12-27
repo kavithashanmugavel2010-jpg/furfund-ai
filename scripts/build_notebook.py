@@ -79,11 +79,53 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.compose import ColumnTransformer
 
-# Resolve repo root cleanly whether run from /notebooks or root
-ROOT = Path.cwd().resolve()
-if ROOT.name == "notebooks":
-    ROOT = ROOT.parent
-sys.path.insert(0, str(ROOT))
+import os
+import warnings
+warnings.filterwarnings("ignore", message=".*eval_set.*")
+
+# Auto-detect Kaggle Notebook (/kaggle/input/) vs. local workspace (./data/raw/)
+IS_KAGGLE = Path("/kaggle/input").exists()
+
+if IS_KAGGLE:
+    KAGGLE_INPUT = Path("/kaggle/input")
+    ROOT = Path("/kaggle/working")
+    MODEL_DIR = ROOT / "models"
+    # Support official petfinder-ai-fur-good bundle or standalone competition inputs
+    def _find_first(candidates):
+        for c in candidates:
+            if c.exists():
+                return c
+        return candidates[0]
+
+    ADOPTION_CSV = _find_first([
+        KAGGLE_INPUT / "petfinder-ai-fur-good/petfinder-adoption-prediction/train/train.csv",
+        KAGGLE_INPUT / "petfinder-adoption-prediction/train/train.csv",
+        KAGGLE_INPUT / "petfinder-adoption-prediction/train.csv",
+    ])
+    PAW_CSV = _find_first([
+        KAGGLE_INPUT / "petfinder-ai-fur-good/petfinder-pawpularity-score/train.csv",
+        KAGGLE_INPUT / "petfinder-pawpularity-score/train.csv",
+    ])
+    PAW_IMG_DIR = _find_first([
+        KAGGLE_INPUT / "petfinder-ai-fur-good/petfinder-pawpularity-score/train",
+        KAGGLE_INPUT / "petfinder-pawpularity-score/train",
+    ])
+    RAW_DIR = ADOPTION_CSV.parent
+    # Make sure repo modules are importable if cloned/attached inside Kaggle
+    for repo_candidate in [Path.cwd(), KAGGLE_INPUT / "furfund-ai", ROOT / "furfund-ai"]:
+        if (repo_candidate / "app" / "backend" / "features.py").exists():
+            sys.path.insert(0, str(repo_candidate))
+            break
+else:
+    ROOT = Path.cwd().resolve()
+    if ROOT.name == "notebooks":
+        ROOT = ROOT.parent
+    sys.path.insert(0, str(ROOT))
+    RAW_DIR = ROOT / "data" / "raw"
+    ADOPTION_CSV = RAW_DIR / "adoption_train.csv"
+    PAW_CSV = RAW_DIR / "pawpularity_train.csv"
+    PAW_IMG_DIR = RAW_DIR / "pawpularity_images"
+    MODEL_DIR = ROOT / "app" / "models"
 
 from app.backend.features import (
     ADOPTION_CATEGORICAL_COLS,
@@ -98,22 +140,22 @@ from app.backend.features import (
     normalize_pawpularity_flags,
 )
 
-RAW_DIR = ROOT / "data" / "raw"
-MODEL_DIR = ROOT / "app" / "models"
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
 SEED = 42
 np.random.seed(SEED)
 
-print("Repo root:", ROOT)
-print("Raw files:", sorted(p.name for p in RAW_DIR.iterdir()))
+print("Environment:", "Kaggle" if IS_KAGGLE else "Local")
+print("Adoption CSV exists:", ADOPTION_CSV.exists(), "|", ADOPTION_CSV.name)
+print("Pawpularity CSV exists:", PAW_CSV.exists(), "|", PAW_CSV.name)
+print("Pawpularity image dir exists:", PAW_IMG_DIR.exists(), "|", PAW_IMG_DIR.name)
 """)
 
 md("## 1. Load Raw Datasets & Quick Schema Check")
 
 code("""
-adoption_df = pd.read_csv(RAW_DIR / "adoption_train.csv")
-paw_df = pd.read_csv(RAW_DIR / "pawpularity_train.csv")
-img_dir = RAW_DIR / "pawpularity_images"
+adoption_df = pd.read_csv(ADOPTION_CSV)
+paw_df = pd.read_csv(PAW_CSV)
+img_dir = PAW_IMG_DIR
 
 print(f"Adoption shape:    {adoption_df.shape} | Unique rescuers: {adoption_df['RescuerID'].nunique()}")
 print(f"Pawpularity shape: {paw_df.shape} | Images available: {len(list(img_dir.glob('*.jpg')))}")
