@@ -53,11 +53,27 @@ md("""
 5. Compact Artifact Export to `/app/models/` (< 15 MB total)
 """)
 
-code("""
+# Read shared feature module so standalone Kaggle uploads work even with Internet OFF
+_FEATURES_SRC = Path("app/backend/features.py").read_text(encoding="utf-8")
+_FEATURES_FALLBACK_CODE = (
+    "if not any((Path(p) / 'app' / 'backend' / 'features.py').exists() for p in sys.path):\n"
+    "    _fb_dir = Path('/kaggle/working/app/backend') if IS_KAGGLE else (Path.cwd() / '_furfund_tmp' / 'app' / 'backend')\n"
+    "    _fb_dir.mkdir(parents=True, exist_ok=True)\n"
+    "    (_fb_dir.parent / '__init__.py').write_text('', encoding='utf-8')\n"
+    "    (_fb_dir / '__init__.py').write_text('', encoding='utf-8')\n"
+    f"    (_fb_dir / 'features.py').write_text({repr(_FEATURES_SRC)}, encoding='utf-8')\n"
+    "    sys.path.insert(0, str(_fb_dir.parents[1]))\n"
+)
+
+code(f"""
 import json
+import os
 import sys
 import time
+import warnings
 from pathlib import Path
+
+warnings.filterwarnings("ignore", message=".*eval_set.*")
 
 import cv2
 import joblib
@@ -79,10 +95,6 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.compose import ColumnTransformer
 
-import os
-import warnings
-warnings.filterwarnings("ignore", message=".*eval_set.*")
-
 # Auto-detect Kaggle Notebook (/kaggle/input/) vs. local workspace (./data/raw/)
 IS_KAGGLE = Path("/kaggle/input").exists()
 
@@ -90,7 +102,7 @@ if IS_KAGGLE:
     KAGGLE_INPUT = Path("/kaggle/input")
     ROOT = Path("/kaggle/working")
     MODEL_DIR = ROOT / "models"
-    # Support official petfinder-ai-fur-good bundle or standalone competition inputs
+
     def _find_first(candidates):
         for c in candidates:
             if c.exists():
@@ -111,7 +123,6 @@ if IS_KAGGLE:
         KAGGLE_INPUT / "petfinder-pawpularity-score/train",
     ])
     RAW_DIR = ADOPTION_CSV.parent
-    # Make sure repo modules are importable if cloned/attached inside Kaggle
     for repo_candidate in [Path.cwd(), KAGGLE_INPUT / "furfund-ai", ROOT / "furfund-ai"]:
         if (repo_candidate / "app" / "backend" / "features.py").exists():
             sys.path.insert(0, str(repo_candidate))
@@ -127,6 +138,8 @@ else:
     PAW_IMG_DIR = RAW_DIR / "pawpularity_images"
     MODEL_DIR = ROOT / "app" / "models"
 
+# Standalone Kaggle fallback (works even with Internet OFF and no attached repo)
+{_FEATURES_FALLBACK_CODE}
 from app.backend.features import (
     ADOPTION_CATEGORICAL_COLS,
     ADOPTION_FEATURE_COLS,
