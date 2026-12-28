@@ -30,6 +30,8 @@ from app.backend.features import (
     PAWPULARITY_FLAG_COLS,
     SPEED_TO_DAYS,
     STATE_CODE_TO_NAME,
+    append_text_svd,
+    apply_thresholds,
     engineer_adoption_features,
     estimate_monthly_care_cost_myr,
     extract_opencv_features_from_bytes,
@@ -100,14 +102,18 @@ state = State()
 
 
 def _predict_pet(pet_dict: dict[str, Any]) -> dict[str, Any]:
-    """Run Model A + counterfactual bounty uplift simulations in <10 ms CPU."""
+    """Run Model A (tabular + TF-IDF/SVD + OptimizedRounder) & counterfactual simulations on CPU."""
     assert state.urgency_bundle is not None
     reg = state.urgency_bundle["reg_model"]
     clf = state.urgency_bundle["clf_model"]
+    tfidf = state.urgency_bundle.get("tfidf_vectorizer")
+    svd = state.urgency_bundle.get("svd_transformer")
+    qwk_thresholds = state.urgency_bundle.get("qwk_thresholds", [0.5, 1.5, 2.5, 3.5])
 
     df_row = pd.DataFrame([pet_dict])
-    X = engineer_adoption_features(df_row)
+    X = append_text_svd(engineer_adoption_features(df_row), df_row, tfidf, svd)
     pred_speed = float(np.clip(reg.predict(X)[0], 0.0, 4.0))
+    pred_speed_cls = int(apply_thresholds(np.array([pred_speed]), qwk_thresholds)[0])
     long_prob = float(np.clip(clf.predict_proba(X)[0, 1], 0.001, 0.999))
 
     # Interpolated expected stay in days from speed class
@@ -124,7 +130,8 @@ def _predict_pet(pet_dict: dict[str, Any]) -> dict[str, Any]:
         if b["intervention"]:
             mod_row = dict(pet_dict)
             mod_row.update(b["intervention"])
-            X_mod = engineer_adoption_features(pd.DataFrame([mod_row]))
+            mod_df = pd.DataFrame([mod_row])
+            X_mod = append_text_svd(engineer_adoption_features(mod_df), mod_df, tfidf, svd)
             new_prob = float(np.clip(clf.predict_proba(X_mod)[0, 1], 0.001, 0.999))
             new_speed = float(np.clip(reg.predict(X_mod)[0], 0.0, 4.0))
             risk_drop_pct = round(max(0.0, (long_prob - new_prob) * 100.0), 1)
@@ -159,6 +166,7 @@ def _predict_pet(pet_dict: dict[str, Any]) -> dict[str, Any]:
 
     return {
         "predicted_speed": round(pred_speed, 2),
+        "predicted_speed_class": pred_speed_cls,
         "long_stay_probability": round(long_prob, 4),
         "urgency_score": urgency_score,
         "priority_score": impact_score,

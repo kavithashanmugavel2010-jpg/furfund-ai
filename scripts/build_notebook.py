@@ -148,9 +148,15 @@ from app.backend.features import (
     PAWPULARITY_FEATURE_COLS,
     PAWPULARITY_FLAG_COLS,
     SPEED_TO_DAYS,
+    TEXT_SVD_COLS,
+    OptimizedRounder,
+    append_text_svd,
+    apply_thresholds,
     engineer_adoption_features,
     extract_opencv_features_from_bgr,
+    fit_text_svd,
     normalize_pawpularity_flags,
+    transform_text_svd,
 )
 
 MODEL_DIR.mkdir(parents=True, exist_ok=True)
@@ -274,18 +280,19 @@ for tr, va in splits_a:
     oof_ridge[va] = ridge_pipe.predict(X_a.iloc[va])
     oof_logreg[va] = lr_pipe.predict_proba(X_a.iloc[va])[:, 1]
 
-# 3. LightGBM (CPU-tuned, compact, fast inference)
+# 3. LightGBM + In-Fold TF-IDF/SVD + Strictly OOF OptimizedRounder
 oof_lgb_reg = np.zeros(len(X_a))
 oof_lgb_clf = np.zeros(len(X_a))
-fold_qwk, fold_auc, fold_brier = [], [], []
+fold_qwk_raw, fold_auc, fold_brier = [], [], []
+model_a_all_cols = ADOPTION_FEATURE_COLS + TEXT_SVD_COLS
 
 lgb_reg_params = dict(
-    n_estimators=450,
-    learning_rate=0.035,
-    num_leaves=23,
+    n_estimators=650,
+    learning_rate=0.03,
+    num_leaves=27,
     min_child_samples=35,
     subsample_for_bin=50000,
-    colsample_bytree=0.8,
+    colsample_bytree=0.75,
     subsample=0.8,
     subsample_freq=1,
     reg_alpha=1.0,
@@ -296,11 +303,11 @@ lgb_reg_params = dict(
 )
 
 lgb_clf_params = dict(
-    n_estimators=450,
+    n_estimators=600,
     learning_rate=0.03,
-    num_leaves=20,
+    num_leaves=23,
     min_child_samples=40,
-    colsample_bytree=0.8,
+    colsample_bytree=0.75,
     subsample=0.8,
     subsample_freq=1,
     reg_alpha=1.2,
@@ -310,28 +317,53 @@ lgb_clf_params = dict(
     verbose=-1,
 )
 
+descs_all = adoption_df["Description"].fillna("").astype(str)
+best_reg_iters, best_clf_iters = [], []
+
 for fold, (tr, va) in enumerate(splits_a):
+    # Fit TF-IDF + TruncatedSVD STRICTLY on training fold descriptions (zero leakage!)
+    tfidf_f, svd_f, svd_tr = fit_text_svd(descs_all.iloc[tr], seed=SEED + fold)
+    svd_va = transform_text_svd(descs_all.iloc[va], tfidf_f, svd_f)
+    X_tr_f = pd.concat([X_a.iloc[tr].reset_index(drop=True), svd_tr.reset_index(drop=True)], axis=1)
+    X_va_f = pd.concat([X_a.iloc[va].reset_index(drop=True), svd_va.reset_index(drop=True)], axis=1)
+
     reg = lgb.LGBMRegressor(**lgb_reg_params)
     reg.fit(
-        X_a.iloc[tr], y_speed[tr],
-        eval_set=[(X_a.iloc[va], y_speed[va])],
+        X_tr_f, y_speed[tr],
+        eval_set=[(X_va_f, y_speed[va])],
         categorical_feature=ADOPTION_CATEGORICAL_COLS,
-        callbacks=[lgb.early_stopping(40, verbose=False)],
+        callbacks=[lgb.early_stopping(50, verbose=False)],
     )
-    oof_lgb_reg[va] = np.clip(reg.predict(X_a.iloc[va]), 0.0, 4.0)
+    oof_lgb_reg[va] = np.clip(reg.predict(X_va_f), 0.0, 4.0)
+    best_reg_iters.append(int(reg.best_iteration_ or 260))
 
     clf = lgb.LGBMClassifier(**lgb_clf_params)
     clf.fit(
-        X_a.iloc[tr], y_long[tr],
-        eval_set=[(X_a.iloc[va], y_long[va])],
+        X_tr_f, y_long[tr],
+        eval_set=[(X_va_f, y_long[va])],
         categorical_feature=ADOPTION_CATEGORICAL_COLS,
-        callbacks=[lgb.early_stopping(40, verbose=False)],
+        callbacks=[lgb.early_stopping(50, verbose=False)],
     )
-    oof_lgb_clf[va] = clf.predict_proba(X_a.iloc[va])[:, 1]
+    oof_lgb_clf[va] = clf.predict_proba(X_va_f)[:, 1]
+    best_clf_iters.append(int(clf.best_iteration_ or 260))
 
-    fold_qwk.append(qwk(y_speed[va], oof_lgb_reg[va]))
+    fold_qwk_raw.append(qwk(y_speed[va], oof_lgb_reg[va]))
     fold_auc.append(roc_auc_score(y_long[va], oof_lgb_clf[va]))
     fold_brier.append(brier_score_loss(y_long[va], oof_lgb_clf[va]))
+
+# Strictly Out-of-Fold OptimizedRounder (Nelder-Mead cutoffs NEVER see validation labels)
+oof_lgb_cls_opt = np.zeros(len(X_a), dtype=int)
+fold_qwk_opt, fold_thresholds = [], []
+for fold, (tr, va) in enumerate(splits_a):
+    rounder = OptimizedRounder().fit(oof_lgb_reg[tr], y_speed[tr])
+    preds_va = rounder.predict(oof_lgb_reg[va])
+    oof_lgb_cls_opt[va] = preds_va
+    fold_thresholds.append(rounder.coef_.tolist())
+    fold_qwk_opt.append(float(cohen_kappa_score(y_speed[va], preds_va, weights="quadratic")))
+
+mean_qwk_thresholds = np.mean(np.array(fold_thresholds), axis=0).tolist()
+overall_qwk_opt = float(cohen_kappa_score(y_speed, oof_lgb_cls_opt, weights="quadratic"))
+overall_qwk_raw = qwk(y_speed, oof_lgb_reg)
 
 results_a = pd.DataFrame([
     {
@@ -349,8 +381,15 @@ results_a = pd.DataFrame([
         "Brier_LongStay": brier_score_loss(y_long, oof_logreg),
     },
     {
-        "Model": "LightGBM (OOF)",
-        "QWK": qwk(y_speed, oof_lgb_reg),
+        "Model": "LightGBM + SVD (raw round)",
+        "QWK": overall_qwk_raw,
+        "RMSE": float(np.sqrt(mean_squared_error(y_speed, oof_lgb_reg))),
+        "ROC_AUC_LongStay": roc_auc_score(y_long, oof_lgb_clf),
+        "Brier_LongStay": brier_score_loss(y_long, oof_lgb_clf),
+    },
+    {
+        "Model": "LightGBM + SVD + OptRounder",
+        "QWK": overall_qwk_opt,
         "RMSE": float(np.sqrt(mean_squared_error(y_speed, oof_lgb_reg))),
         "ROC_AUC_LongStay": roc_auc_score(y_long, oof_lgb_clf),
         "Brier_LongStay": brier_score_loss(y_long, oof_lgb_clf),
@@ -358,20 +397,28 @@ results_a = pd.DataFrame([
 ])
 print("=== Model A — 5-Fold StratifiedGroupKFold (grouped by RescuerID) ===")
 print(results_a.round(4).to_string(index=False))
-print(f"\\nLightGBM fold QWK:   {np.mean(fold_qwk):.4f} ± {np.std(fold_qwk):.4f}")
-print(f"LightGBM fold AUC:   {np.mean(fold_auc):.4f} ± {np.std(fold_auc):.4f}")
-print(f"LightGBM fold Brier: {np.mean(fold_brier):.4f} ± {np.std(fold_brier):.4f}")
+print(f"\\nLightGBM+SVD raw QWK:       {overall_qwk_raw:.4f} (fold {np.mean(fold_qwk_raw):.4f} ± {np.std(fold_qwk_raw):.4f})")
+print(f"LightGBM+SVD OptRound QWK:  {overall_qwk_opt:.4f} (fold {np.mean(fold_qwk_opt):.4f} ± {np.std(fold_qwk_opt):.4f})")
+print(f"Mean OOF QWK thresholds:    {[round(t, 4) for t in mean_qwk_thresholds]}")
+print(f"LightGBM+SVD fold AUC:      {np.mean(fold_auc):.4f} ± {np.std(fold_auc):.4f}")
+print(f"LightGBM+SVD fold Brier:    {np.mean(fold_brier):.4f} ± {np.std(fold_brier):.4f}")
+print(f"Avg best iters — reg: {np.mean(best_reg_iters):.0f}, clf: {np.mean(best_clf_iters):.0f}")
 """)
 
 md("### 3.1 Final Fit on All Data, Calibration Curve & Feature Importance")
 
 code("""
-# Fit compact full-data models using conservative tree counts derived from CV
-final_reg_a = lgb.LGBMRegressor(**{**lgb_reg_params, "n_estimators": 260})
-final_reg_a.fit(X_a, y_speed, categorical_feature=ADOPTION_CATEGORICAL_COLS)
+# Fit final TF-IDF + SVD and compact full-data LightGBM models using CV-informed tree counts
+final_tfidf, final_svd, svd_full = fit_text_svd(descs_all, seed=SEED)
+X_a_full = pd.concat([X_a.reset_index(drop=True), svd_full.reset_index(drop=True)], axis=1)
 
-final_clf_a = lgb.LGBMClassifier(**{**lgb_clf_params, "n_estimators": 260})
-final_clf_a.fit(X_a, y_long, categorical_feature=ADOPTION_CATEGORICAL_COLS)
+n_reg_final = int(np.clip(round(np.mean(best_reg_iters) * 1.1), 160, 420))
+n_clf_final = int(np.clip(round(np.mean(best_clf_iters) * 1.1), 160, 420))
+final_reg_a = lgb.LGBMRegressor(**{**lgb_reg_params, "n_estimators": n_reg_final})
+final_reg_a.fit(X_a_full, y_speed, categorical_feature=ADOPTION_CATEGORICAL_COLS)
+
+final_clf_a = lgb.LGBMClassifier(**{**lgb_clf_params, "n_estimators": n_clf_final})
+final_clf_a.fit(X_a_full, y_long, categorical_feature=ADOPTION_CATEGORICAL_COLS)
 
 # Calibration curve bins (OOF probabilities)
 bins = np.linspace(0, 1, 11)
@@ -392,7 +439,7 @@ print(cal_df.round(3).to_string(index=False))
 
 # Top feature importances
 imp_df = pd.DataFrame({
-    "feature": ADOPTION_FEATURE_COLS,
+    "feature": model_a_all_cols,
     "importance": final_clf_a.feature_importances_,
 }).sort_values("importance", ascending=False).head(15)
 
@@ -416,14 +463,14 @@ md("### 3.2 Counterfactual Intervention Uplift Demo")
 
 code("""
 def simulate_counterfactual(row_df: pd.DataFrame, updates: dict) -> dict:
-    base_X = engineer_adoption_features(row_df)
+    base_X = append_text_svd(engineer_adoption_features(row_df), row_df, final_tfidf, final_svd)
     base_prob = float(final_clf_a.predict_proba(base_X)[0, 1])
     base_speed = float(np.clip(final_reg_a.predict(base_X)[0], 0.0, 4.0))
 
     mod_df = row_df.copy()
     for k, v in updates.items():
         mod_df[k] = v
-    mod_X = engineer_adoption_features(mod_df)
+    mod_X = append_text_svd(engineer_adoption_features(mod_df), mod_df, final_tfidf, final_svd)
     mod_prob = float(final_clf_a.predict_proba(mod_X)[0, 1])
     mod_speed = float(np.clip(final_reg_a.predict(mod_X)[0], 0.0, 4.0))
 
@@ -626,15 +673,24 @@ code("""
 urgency_bundle = {
     "reg_model": final_reg_a,
     "clf_model": final_clf_a,
-    "feature_cols": ADOPTION_FEATURE_COLS,
+    "tfidf_vectorizer": final_tfidf,
+    "svd_transformer": final_svd,
+    "qwk_thresholds": mean_qwk_thresholds,
+    "feature_cols": model_a_all_cols,
+    "tabular_feature_cols": ADOPTION_FEATURE_COLS,
+    "text_svd_cols": TEXT_SVD_COLS,
     "categorical_cols": ADOPTION_CATEGORICAL_COLS,
     "numeric_cols": ADOPTION_NUMERIC_COLS,
     "speed_to_days": SPEED_TO_DAYS,
     "calibration_bins": cal_df.to_dict(orient="records"),
     "cv_summary": results_a.to_dict(orient="records"),
     "fold_metrics": {
-        "qwk_mean": float(np.mean(fold_qwk)),
-        "qwk_std": float(np.std(fold_qwk)),
+        "qwk_raw_mean": float(np.mean(fold_qwk_raw)),
+        "qwk_raw_std": float(np.std(fold_qwk_raw)),
+        "qwk_opt_mean": float(np.mean(fold_qwk_opt)),
+        "qwk_opt_std": float(np.std(fold_qwk_opt)),
+        "qwk_opt_oof": overall_qwk_opt,
+        "qwk_thresholds": [round(float(t), 4) for t in mean_qwk_thresholds],
         "auc_mean": float(np.mean(fold_auc)),
         "auc_std": float(np.std(fold_auc)),
         "brier_mean": float(np.mean(fold_brier)),

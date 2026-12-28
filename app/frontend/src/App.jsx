@@ -137,9 +137,50 @@ function createSyntheticTestPhoto(variant = 'blurry') {
   })
 }
 
+function buildSharePitch(pet) {
+  const remaining = Math.max(0, Math.round((pet.target_myr || 0) - (pet.total_funded_myr || 0)))
+  const url = 'https://furfund-ai.onrender.com'
+  if (remaining <= 0) {
+    return `🎉 ${pet.name} (${pet.species}, ${pet.state}) is 100% funded on FurFund AI! Help sponsor the next urgent shelter pet: ${url}`
+  }
+  return `🐾 Urgent Care Needed: ${pet.name} (${pet.species}, ${pet.state}) — ${pet.risk_tier} Risk (Urgency ${pet.urgency_score}/100). RM ${remaining} left to hit the care-bounty goal (95% goes directly to verified rescuers). Sponsor a milestone: ${url}`
+}
+
 export default function App() {
   const [theme, setTheme] = useState('light')
   const [tab, setTab] = useState('feed')
+  const [copiedPetId, setCopiedPetId] = useState(null)
+
+  async function handleCopyPitch(pet) {
+    const text = buildSharePitch(pet)
+    let copied = false
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text)
+        copied = true
+      } catch {
+        copied = false
+      }
+    }
+    if (!copied) {
+      const ta = document.createElement('textarea')
+      ta.value = text
+      ta.setAttribute('readonly', '')
+      ta.style.position = 'fixed'
+      ta.style.left = '-9999px'
+      document.body.appendChild(ta)
+      ta.select()
+      try {
+        document.execCommand('copy')
+      } finally {
+        document.body.removeChild(ta)
+      }
+    }
+    setCopiedPetId(pet.pet_id)
+    setTimeout(() => {
+      setCopiedPetId((curr) => (curr === pet.pet_id ? null : curr))
+    }, 2000)
+  }
 
   // Feed state
   const [feed, setFeed] = useState([])
@@ -466,9 +507,26 @@ export default function App() {
                         })}
                       </div>
 
-                      <div className="pet-footer">
-                        <span>{pet.rescuer_name}</span>
-                        <span>Vacc: {pet.vaccinated} · Neut: {pet.sterilized}</span>
+                      <div className="pet-footer" style={{ gap: '0.5rem', flexWrap: 'wrap' }}>
+                        <span style={{ minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                          {pet.rescuer_name} · Vacc: {pet.vaccinated} · Neut: {pet.sterilized}
+                        </span>
+                        <button
+                          type="button"
+                          className="btn-secondary"
+                          onClick={() => handleCopyPitch(pet)}
+                          style={{
+                            padding: '0.28rem 0.62rem',
+                            fontSize: '0.73rem',
+                            whiteSpace: 'nowrap',
+                            ...(copiedPetId === pet.pet_id
+                              ? { background: 'var(--success-soft)', color: 'var(--success)', borderColor: 'transparent' }
+                              : {}),
+                          }}
+                          title="Copy ready-to-paste WhatsApp fundraising pitch"
+                        >
+                          {copiedPetId === pet.pet_id ? 'Copied! ✓' : 'Share Pitch'}
+                        </button>
                       </div>
                     </div>
                   </article>

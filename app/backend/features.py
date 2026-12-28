@@ -13,12 +13,15 @@ import numpy as np
 import pandas as pd
 
 # Exact Model A input columns expected by the tabular pipeline
+SVD_N_COMPONENTS = 16
+TEXT_SVD_COLS = [f"desc_svd_{i}" for i in range(SVD_N_COMPONENTS)]
+
 ADOPTION_NUMERIC_COLS = [
     "Age", "LogAge", "Quantity", "LogQuantity", "Fee", "LogFee",
     "PhotoAmt", "VideoAmt", "HasPhoto", "HasVideo", "HasName",
     "DescLen", "DescWordCount", "HasDesc", "DescHasHealthKw", "DescHasAdoptKw",
     "MedicalRiskScore", "CareReadinessScore", "IsMixedBreed", "IsBlackPrimary",
-    "HasSecondBreed", "HasSecondColor", "HasThirdColor", "IsLitter",
+    "HasSecondBreed", "HasSecondColor", "HasThirdColor", "NColors", "IsLitter",
     "IsSenior", "IsPuppyKitten", "FeePerPet", "PhotosPerPet",
 ]
 
@@ -173,6 +176,11 @@ def engineer_adoption_features(df: pd.DataFrame) -> pd.DataFrame:
     out["HasSecondBreed"] = (out["Breed2"] > 0).astype(int)
     out["HasSecondColor"] = (out["Color2"] > 0).astype(int)
     out["HasThirdColor"] = (out["Color3"] > 0).astype(int)
+    out["NColors"] = (
+        (out["Color1"] > 0).astype(int)
+        + (out["Color2"] > 0).astype(int)
+        + (out["Color3"] > 0).astype(int)
+    ).astype(int)
     out["IsLitter"] = (qty > 1).astype(int)
     out["IsSenior"] = (age >= 60).astype(int)
     out["IsPuppyKitten"] = (age <= 6).astype(int)
@@ -180,6 +188,112 @@ def engineer_adoption_features(df: pd.DataFrame) -> pd.DataFrame:
     out["PhotosPerPet"] = photo_amt / qty
 
     return out[ADOPTION_FEATURE_COLS]
+
+
+def fit_text_svd(
+    descriptions: pd.Series,
+    n_components: int = SVD_N_COMPONENTS,
+    max_features: int = 2000,
+    seed: int = 42,
+) -> tuple[Any, Any, pd.DataFrame]:
+    """Fit TF-IDF + TruncatedSVD on training descriptions ONLY (prevents leakage)."""
+    from sklearn.decomposition import TruncatedSVD
+    from sklearn.feature_extraction.text import TfidfVectorizer
+
+    texts = descriptions.fillna("").astype(str).tolist()
+    tfidf = TfidfVectorizer(
+        max_features=max_features,
+        sublinear_tf=True,
+        stop_words="english",
+        ngram_range=(1, 2),
+        min_df=2,
+    )
+    mat = tfidf.fit_transform(texts)
+    actual_k = max(1, min(n_components, mat.shape[1] - 1, mat.shape[0] - 1))
+    svd = TruncatedSVD(n_components=actual_k, random_state=seed)
+    emb = svd.fit_transform(mat)
+    cols = [f"desc_svd_{i}" for i in range(n_components)]
+    padded = np.zeros((len(texts), n_components), dtype=np.float32)
+    padded[:, :actual_k] = emb.astype(np.float32)
+    return tfidf, svd, pd.DataFrame(padded, index=descriptions.index, columns=cols)
+
+
+def transform_text_svd(
+    descriptions: pd.Series,
+    tfidf: Any,
+    svd: Any,
+    n_components: int = SVD_N_COMPONENTS,
+) -> pd.DataFrame:
+    """Transform unseen descriptions with pre-fitted TF-IDF + TruncatedSVD."""
+    texts = descriptions.fillna("").astype(str).tolist()
+    mat = tfidf.transform(texts)
+    emb = svd.transform(mat)
+    cols = [f"desc_svd_{i}" for i in range(n_components)]
+    padded = np.zeros((len(texts), n_components), dtype=np.float32)
+    padded[:, : emb.shape[1]] = emb.astype(np.float32)
+    return pd.DataFrame(padded, index=descriptions.index, columns=cols)
+
+
+def append_text_svd(
+    X_tab: pd.DataFrame,
+    raw_df: pd.DataFrame,
+    tfidf: Any | None,
+    svd: Any | None,
+) -> pd.DataFrame:
+    """Append TF-IDF+SVD description columns identically in training and serving."""
+    if tfidf is None or svd is None:
+        return X_tab
+    descs = raw_df["Description"] if "Description" in raw_df.columns else pd.Series("", index=raw_df.index)
+    svd_df = transform_text_svd(descs, tfidf, svd)
+    svd_df.index = X_tab.index
+    return pd.concat([X_tab, svd_df], axis=1)
+
+
+def apply_thresholds(preds: np.ndarray, thresholds: list[float] | np.ndarray) -> np.ndarray:
+    """Map continuous AdoptionSpeed predictions to ordinal classes 0..4."""
+    t = np.sort(np.asarray(thresholds, dtype=float))
+    arr = np.asarray(preds, dtype=float)
+    out = np.empty(arr.shape, dtype=int)
+    out[arr < t[0]] = 0
+    out[(arr >= t[0]) & (arr < t[1])] = 1
+    out[(arr >= t[1]) & (arr < t[2])] = 2
+    out[(arr >= t[2]) & (arr < t[3])] = 3
+    out[arr >= t[3]] = 4
+    return out
+
+
+class OptimizedRounder:
+    """Nelder-Mead threshold tuner maximizing Quadratic Weighted Kappa (fit OOF strictly)."""
+
+    def __init__(self, initial_coef: tuple[float, float, float, float] = (0.5, 1.5, 2.5, 3.5)) -> None:
+        self.initial_coef = list(initial_coef)
+        self.coef_: np.ndarray = np.array(initial_coef, dtype=float)
+
+    def _loss(self, coef: np.ndarray, X: np.ndarray, y: np.ndarray) -> float:
+        from sklearn.metrics import cohen_kappa_score
+
+        y_pred = apply_thresholds(X, coef)
+        return -float(cohen_kappa_score(y, y_pred, weights="quadratic"))
+
+    def fit(self, X: np.ndarray, y: np.ndarray) -> "OptimizedRounder":
+        from scipy.optimize import minimize
+
+        X_arr = np.asarray(X, dtype=float)
+        y_arr = np.asarray(y, dtype=int)
+        # Seed Nelder-Mead from both midpoint and quantile-informed starts
+        q_init = np.quantile(X_arr, [0.04, 0.24, 0.51, 0.72]).tolist()
+        best_val = float("inf")
+        best_coef = np.array(self.initial_coef, dtype=float)
+        for init in (self.initial_coef, q_init, [1.2, 2.0, 2.5, 3.0]):
+            res = minimize(self._loss, init, args=(X_arr, y_arr), method="Nelder-Mead", options={"maxiter": 600})
+            if res.fun < best_val:
+                best_val = float(res.fun)
+                best_coef = np.sort(res.x)
+        self.coef_ = best_coef
+        return self
+
+    def predict(self, X: np.ndarray) -> np.ndarray:
+        return apply_thresholds(X, self.coef_)
 
 
 def normalize_pawpularity_flags(df: pd.DataFrame) -> pd.DataFrame:

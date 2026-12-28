@@ -15,74 +15,90 @@
     {
       "Model": "Ridge / LogisticReg",
       "QWK": 0.26166939011679735,
-      "RMSE": 1.0901096564484674,
-      "ROC_AUC_LongStay": 0.7468834149341663,
-      "Brier_LongStay": 0.16982270690785314
+      "RMSE": 1.090109911794494,
+      "ROC_AUC_LongStay": 0.7468641259397426,
+      "Brier_LongStay": 0.1698279825144039
     },
     {
-      "Model": "LightGBM (OOF)",
-      "QWK": 0.25687187768644515,
-      "RMSE": 1.0773841001339288,
-      "ROC_AUC_LongStay": 0.7542033896898603,
-      "Brier_LongStay": 0.16734284062195498
+      "Model": "LightGBM + SVD (raw round)",
+      "QWK": 0.25866384190951774,
+      "RMSE": 1.0780784033955473,
+      "ROC_AUC_LongStay": 0.7520202352586398,
+      "Brier_LongStay": 0.16799145537709687
+    },
+    {
+      "Model": "LightGBM + SVD + OptRounder",
+      "QWK": 0.3794497038733252,
+      "RMSE": 1.0780784033955473,
+      "ROC_AUC_LongStay": 0.7520202352586398,
+      "Brier_LongStay": 0.16799145537709687
     }
   ],
   "model_a_folds": {
-    "qwk_mean": 0.256802612153925,
-    "qwk_std": 0.020546096760636973,
-    "auc_mean": 0.7538757554542358,
-    "auc_std": 0.018006250492361098,
-    "brier_mean": 0.16734435254398328,
-    "brier_std": 0.00503486198195481
+    "qwk_raw_mean": 0.25836107443745665,
+    "qwk_raw_std": 0.019359434836633906,
+    "qwk_opt_mean": 0.3786762261617652,
+    "qwk_opt_std": 0.020235537111044977,
+    "qwk_opt_oof": 0.3794497038733252,
+    "qwk_thresholds": [
+      1.2606,
+      2.1555,
+      2.5553,
+      2.8746
+    ],
+    "auc_mean": 0.752603631772738,
+    "auc_std": 0.017220619505281295,
+    "brier_mean": 0.1679945018959372,
+    "brier_std": 0.004353731019590912
   },
   "model_a_subgroups": [
     {
       "Subgroup": "Overall",
       "Count": 14993,
       "LongStayRate": 0.2799306342960048,
-      "MAE_Speed": 0.9062008791405429,
-      "ROC_AUC": 0.7542033896898603,
-      "Brier": 0.16734284062195498
+      "MAE_Speed": 0.9073868267921069,
+      "ROC_AUC": 0.7520202352586398,
+      "Brier": 0.16799145537709687
     },
     {
       "Subgroup": "Missing Description",
       "Count": 13,
       "LongStayRate": 0.38461538461538464,
-      "MAE_Speed": 0.9679658418354025,
-      "ROC_AUC": 0.525,
-      "Brier": 0.27271383143427275
+      "MAE_Speed": 0.8804128294470767,
+      "ROC_AUC": 0.6000000000000001,
+      "Brier": 0.24661604485603794
     },
     {
       "Subgroup": "Multi-pet Litter (Qty>1)",
       "Count": 3428,
       "LongStayRate": 0.3258459743290548,
-      "MAE_Speed": 0.9304296053339745,
-      "ROC_AUC": 0.7384582396982706,
-      "Brier": 0.1842947156163278
+      "MAE_Speed": 0.9344993798326345,
+      "ROC_AUC": 0.7359084476678623,
+      "Brier": 0.185825142420123
     },
     {
       "Subgroup": "Senior / Extreme Age (>=84m)",
       "Count": 243,
       "LongStayRate": 0.3497942386831276,
-      "MAE_Speed": 0.8923651152995926,
-      "ROC_AUC": 0.6950856291883842,
-      "Brier": 0.20120390466985855
+      "MAE_Speed": 0.8969685507275098,
+      "ROC_AUC": 0.7070737155621741,
+      "Brier": 0.19946057162510245
     },
     {
       "Subgroup": "Zero Photos",
       "Count": 341,
       "LongStayRate": 0.624633431085044,
-      "MAE_Speed": 1.0577915264272342,
-      "ROC_AUC": 0.6545261150234741,
-      "Brier": 0.22473078715583558
+      "MAE_Speed": 1.0682039292379943,
+      "ROC_AUC": 0.6553697183098592,
+      "Brier": 0.22608234552378143
     },
     {
       "Subgroup": "Minor/Serious Injury",
       "Count": 515,
       "LongStayRate": 0.3592233009708738,
-      "MAE_Speed": 0.9548731528955635,
-      "ROC_AUC": 0.724029484029484,
-      "Brier": 0.19893945740989552
+      "MAE_Speed": 0.9663758386843161,
+      "ROC_AUC": 0.715986895986896,
+      "Brier": 0.20213383711738703
     }
   ],
   "model_b_selected": "LightGBM (Flags + OpenCV)",
@@ -115,64 +131,64 @@
   ],
   "model_a_top_features": [
     {
-      "feature": "Age",
-      "importance": 524
-    },
-    {
-      "feature": "DescLen",
-      "importance": 457
+      "feature": "PhotosPerPet",
+      "importance": 283
     },
     {
       "feature": "Breed1",
-      "importance": 450
+      "importance": 261
     },
     {
-      "feature": "PhotosPerPet",
-      "importance": 403
+      "feature": "Age",
+      "importance": 260
     },
     {
-      "feature": "DescWordCount",
-      "importance": 396
+      "feature": "desc_svd_8",
+      "importance": 225
     },
     {
-      "feature": "State",
-      "importance": 276
+      "feature": "desc_svd_2",
+      "importance": 179
     },
     {
-      "feature": "Breed2",
-      "importance": 256
+      "feature": "desc_svd_3",
+      "importance": 172
     },
     {
-      "feature": "PhotoAmt",
-      "importance": 187
-    },
-    {
-      "feature": "MedicalRiskScore",
+      "feature": "desc_svd_7",
       "importance": 171
     },
     {
-      "feature": "MaturitySize",
+      "feature": "desc_svd_12",
+      "importance": 167
+    },
+    {
+      "feature": "desc_svd_14",
+      "importance": 167
+    },
+    {
+      "feature": "desc_svd_15",
+      "importance": 167
+    },
+    {
+      "feature": "desc_svd_5",
       "importance": 158
     },
     {
-      "feature": "Fee",
-      "importance": 144
+      "feature": "desc_svd_13",
+      "importance": 154
     },
     {
-      "feature": "Color1",
-      "importance": 140
+      "feature": "desc_svd_11",
+      "importance": 147
     },
     {
-      "feature": "Quantity",
-      "importance": 135
+      "feature": "desc_svd_10",
+      "importance": 145
     },
     {
-      "feature": "Color2",
-      "importance": 132
-    },
-    {
-      "feature": "Sterilized",
-      "importance": 126
+      "feature": "State",
+      "importance": 145
     }
   ],
   "model_b_top_features": [
